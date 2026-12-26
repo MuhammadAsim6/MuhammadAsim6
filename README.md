@@ -8,7 +8,7 @@ My work involves processing large volumes of data, designing efficient database 
 
 I'm particularly interested in database internals, distributed computing, storage systems, and the engineering challenges behind high-throughput data platforms.
 
-[LinkedIn](https://www.linkedin.com/in/muhammadasim6/) · [GitHub](https://github.com/MuhammadAsim6)
+[LinkedIn](https://www.linkedin.com/in/muhammadasim6/) 
 
 ---
 
@@ -96,22 +96,13 @@ My contributions focus on release engineering, continuous integration, and devel
 
 ---
 
-## Research & Engineering Interests
+## Currently Exploring & Engineering Interests
 
-- Distributed database architectures
 - Database storage engines and indexing strategies
-- High-performance blockchain data processing
 - Replication, consistency, and fault tolerance
 - Distributed file systems and erasure coding
 - Event-driven systems and stream processing
 - Ethereum rollups and Layer 2 infrastructure
-
----
-
-## Currently Exploring
-
-- High-performance backend development with Go and Rust
-- Ethereum and EVM-compatible blockchain indexing
 - Advanced PostgreSQL and ClickHouse internals
 - Distributed storage architecture and recovery mechanisms
 - Performance benchmarking of data-intensive applications
@@ -132,4 +123,3 @@ Academic interests include distributed systems, database management systems, ope
 I'm interested in collaborating on open-source projects, database infrastructure, distributed systems, blockchain engineering, and research opportunities.
 
 - [LinkedIn](https://www.linkedin.com/in/muhammadasim6/)
-- [GitHub](https://github.com/MuhammadAsim6)
